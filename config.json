@@ -1,0 +1,24 @@
+{
+  "hotkeys": {
+    "toggle": "ctrl+alt+l",
+    "next": "ctrl+alt+right",
+    "previous": "ctrl+alt+left",
+    "map_next": "ctrl+alt+down",
+    "map_previous": "ctrl+alt+up",
+    "post_plant": "ctrl+alt+p",
+    "phase_clear": "ctrl+alt+0"
+  },
+  "size": {
+    "width": 680,
+    "height": 460
+  },
+  "opacity": 1.0,
+  "position": {
+    "x": null,
+    "y": null
+  },
+  "sort": {
+    "map": "Ascent",
+    "agent": "Sova"
+  }
+}

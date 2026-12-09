@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Your own screenshots are personal; keep them out of git.
+lineups/
+# Local state written at runtime.
+config.local.json
