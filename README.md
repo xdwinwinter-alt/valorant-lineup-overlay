@@ -201,6 +201,5 @@ Both say `PASS` or list what broke.
   network; it is the same pixels Print Screen would save.
 - Hotkeys are global. If another app already owns a combination, the listener
   prints a warning; change it in `config.json` or with `--hotkey`.
-- Tested on a desktop: the window renders, positions itself bottom-right, the
-  hotkey toggles it, and `Ctrl+Alt+P` filters to the one post-plant card. Not
-  tested during a live match.
+- What is verified: the window renders, positions itself bottom-right, the
+  hotkey toggles it, and `Ctrl+Alt+P` filters to cards tagged post-plant.
